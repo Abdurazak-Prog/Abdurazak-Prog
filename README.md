@@ -1,16 +1,35 @@
-## Hi there 👋
+# 👋 Hello!
 
-<!--
-**Abdurazak-Prog/Abdurazak-Prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Abdi Hasen, an aspiring software developer interested in programming, problem-solving, and building practical applications.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+### 📚 Studied & Practiced
+
+- **C++:** OOP, Data Structures, Algorithms.
+- **C#:** Windows Forms.
+- **SQL Server:** SQL, Database Design.
+- **Git & GitHub:** Version Control.
+
+### 🎯 Currently Learning
+
+- OOP in C# (Programming Advices).
+- Improving my problem-solving skills.
+
+---
+
+## 🛠️ Technologies & Tools
+
+**Languages:** C++, C#
+
+**Database:** Microsoft SQL Server
+
+**Tools:** Visual Studio, SSMS, Git, GitHub
+
+---
+
+## 🚀 My Goal
+
+Full-Stack Developer.
